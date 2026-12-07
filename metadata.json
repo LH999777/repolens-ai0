@@ -1,0 +1,6 @@
+{
+  "name": "RepoLens AI — GitHub Project Architecture Explainer",
+  "description": "Analyze any public GitHub repository into an interactive architecture diagram, file complexity breakdown, live code inspector, grounded Q&A, spoken walkthrough, and ARCHITECTURE.md export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
